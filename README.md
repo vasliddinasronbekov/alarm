@@ -180,3 +180,4 @@ rm -rf ~/.config/alarm-clock ~/.config/systemd/user/alarm-clock.service
 ~/.config/systemd/user/alarm-clock.service
 ```
 # alarm
+Powered by [AWDS](https://awds.uz)
