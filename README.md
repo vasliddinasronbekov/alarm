@@ -10,8 +10,8 @@ system goes back to sleep once it's done (optionally).
 ## Installation
 
 ```bash
-git clone <this-repo>  # or copy the files
-cd alarm-clock
+git clone https://github.com/vasliddinasronbekov/alarm.git  # or copy the files
+cd alarm
 sudo bash install.sh
 ```
 
